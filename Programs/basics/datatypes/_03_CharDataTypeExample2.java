@@ -12,5 +12,4 @@ public class _03_CharDataTypeExample2 {
 		System.out.println("The Grade of Student 3 is : " + Student3);
 
 	}
-
 }
