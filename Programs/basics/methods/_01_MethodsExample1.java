@@ -1,7 +1,7 @@
 package basics.methods;
 
-public class MethodsExample1 {
-
+// No Parameter, No Return Value.
+public class _01_MethodsExample1 {
 	public static void main(String[] args) 
 	{
 		add();
@@ -11,7 +11,6 @@ public class MethodsExample1 {
 	{
 		int num1 = 10;
 		int num2 = 5;
-		
 		int res = num1 + num2;
 		System.out.println(res);
 	}
