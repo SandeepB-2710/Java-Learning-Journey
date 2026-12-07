@@ -1,5 +1,12 @@
 package basics.methods;
 
+/* 
+   A method is a block of code in a program that performs a specific task. 
+   It is used to organize and reuse code efficiently.
+   Methods can take input values (parameters), perform operations, and return results. 
+*/
+
+
 // No Parameter, No Return Value.
 public class _01_MethodsExample1 {
 	public static void main(String[] args) 
