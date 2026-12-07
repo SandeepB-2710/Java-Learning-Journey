@@ -10,8 +10,5 @@ public class _05_Example_12_Welcome_Message {
 		
 		String message = welcomeMessage();
 		System.out.println(message);
-		
-
 	}
-
 }
