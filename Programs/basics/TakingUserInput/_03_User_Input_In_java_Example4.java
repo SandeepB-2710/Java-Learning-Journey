@@ -11,7 +11,5 @@ public class _03_User_Input_In_java_Example4 {
 		
 		System.out.println(num);
 		sc.close();
-
 	}
-
 }
