@@ -7,6 +7,9 @@ public class _07_User_Input_In_java_Example7 {
 		System.out.println("Enter the number to find Square : ");
 		int num = scan.nextInt();
 		System.out.println(Square(num));
+		
+		scan.close();
+		
 	}
 	
 	static int Square(int num) {
