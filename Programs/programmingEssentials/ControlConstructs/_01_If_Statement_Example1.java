@@ -10,7 +10,7 @@ divisible by 5 (i.e., number % 5 == 0 ), the program should print "Multiple of 5
 package programmingEssentials.ControlConstructs;
 import java.util.Scanner;
 
-public class _01_ControlConstructs_Example01 {
+public class _01_If_Statement_Example1 {
 
 	public static void main(String[] args) 
 	{

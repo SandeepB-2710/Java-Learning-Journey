@@ -10,7 +10,7 @@ achieve this.
 package programmingEssentials.ControlConstructs;
 import java.util.Scanner;
 
-public class _07_ControlConstructs_Example7 {
+public class _07_If_Else_IF_Example7 {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter day number : ");

@@ -12,7 +12,7 @@ Senior Citizen".
 package programmingEssentials.ControlConstructs;
 import java.util.Scanner;
 
-public class _03_ControlConstructs_Example3 {
+public class _03_If_Else_Example3 {
 
 	public static void main(String[] args) {
 		Scanner scan = new Scanner(System.in);

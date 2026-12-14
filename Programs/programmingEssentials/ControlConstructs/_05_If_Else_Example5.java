@@ -1,5 +1,5 @@
 package programmingEssentials.ControlConstructs;
-public class _05_ControlConstructs_Example5 {
+public class _05_If_Else_Example5 {
 	public static void main(String[] args) {
 		int score = 75;
 		if (score >= 35) 

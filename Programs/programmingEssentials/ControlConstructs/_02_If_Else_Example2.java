@@ -11,7 +11,7 @@ task is to complete the code so that if the number is even (i.e., divisible by 2
 package programmingEssentials.ControlConstructs;
 import java.util.Scanner;
 
-public class _02_ControlConstructs_Example2 {
+public class _02_If_Else_Example2 {
 
 	public static void main(String[] args) {
 		Scanner scan = new Scanner(System.in);

@@ -1,7 +1,7 @@
 package programmingEssentials.ControlConstructs;
 import java.util.Scanner;
 
-public class _04_ControlConstructs_Example4 {
+public class _04_If_Else_Example4 {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter Age : ");

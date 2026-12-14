@@ -1,6 +1,6 @@
 package programmingEssentials.ControlConstructs;
 
-public class _10_ControlConstructs_Example10 {
+public class _10_If_Else_IF_Example10 {
 
 	public static void main(String[] args) {
 		int time = 10;

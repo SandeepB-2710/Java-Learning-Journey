@@ -14,7 +14,7 @@ follows:
 package programmingEssentials.ControlConstructs;
 import java.util.Scanner;
 
-public class _09_ControlConstructs_Example9 {
+public class _09_If_Else_IF_Example9 {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter Number : ");

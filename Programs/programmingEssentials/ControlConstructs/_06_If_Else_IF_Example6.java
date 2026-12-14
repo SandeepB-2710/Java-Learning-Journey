@@ -1,6 +1,6 @@
 package programmingEssentials.ControlConstructs;
 
-public class _06_ControlConstructs_Example6 {
+public class _06_If_Else_IF_Example6 {
 
 	public static void main(String[] args) {
 		int age = 25;

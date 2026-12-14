@@ -10,7 +10,7 @@ to achieve this.
 package programmingEssentials.ControlConstructs;
 import java.util.Scanner;
 
-public class _08_ControlConstructs_Example8 {
+public class _08_If_Else_IF_Example8 {
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 	
@@ -23,16 +23,13 @@ public class _08_ControlConstructs_Example8 {
 	}
 	static void checkNumber(int number)
 	{
-		if (number > 0) 
-		{
+		if (number > 0) {
 			System.out.println("The number is Positive.");
 		}
-		else if (number < 0)
-		{
+		else if (number < 0){
 			System.out.println("The number is Negative.");
 		}
-		else
-		{
+		else if (number == 0){
 			System.out.println("The number is 0.");
 		}
 	}
