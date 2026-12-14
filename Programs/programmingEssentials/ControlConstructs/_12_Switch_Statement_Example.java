@@ -19,6 +19,7 @@ public class _12_Switch_Statement_Example {
 		Scanner sc= new Scanner(System.in);
 		System.out.println("Enter Month Number : ");
 		int month = sc.nextInt();
+		sc.close();
 		whichSeason(month);
 	}
 	
