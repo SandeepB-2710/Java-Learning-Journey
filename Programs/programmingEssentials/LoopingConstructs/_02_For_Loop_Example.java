@@ -6,6 +6,7 @@ public class _02_For_Loop_Example {
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter number : ");
 		int num = sc.nextInt();
+		sc.close();
 		int sum = 0;
 		
 		for (int i = 0; i <= num; i++) {
