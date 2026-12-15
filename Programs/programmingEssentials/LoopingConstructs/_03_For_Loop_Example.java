@@ -18,5 +18,6 @@ public class _03_For_Loop_Example {
 		for(int i = timerStarts; i >= 0; i--) {
 			System.out.println(i);
 		}
+		sc.close();
 	}
 }
