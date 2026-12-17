@@ -1,0 +1,2531 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 11
+/Kids [ 4 0 R 11 0 R 15 0 R 19 0 R 23 0 R 27 0 R 31 0 R 35 0 R 39 0 R 43 0 R 47 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 7 0 R
+/F2 8 0 R
+/F2-0 9 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5712
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 760.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 5 Tm /F2 22 Tf 27 TL 138.5452 0 Td (JAVA OPERATORS) Tj T* -138.5452 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 738.7008 cm
+q
+.321569 .396078 .47451 rg
+BT 1 0 0 1 0 4 Tm /F1 10 Tf 14 TL 83.69417 0 Td (25 Detailed Interview Questions and Answers | Fresher to Intermediate) Tj T* -83.69417 0 Td ET
+Q
+Q
+q
+1 0 0 1 57.02362 695.7008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (How to use this guide:) Tj /F1 8.8 Tf ( Read the interview-ready answer, trace each code example manually, and practise explaining) Tj T* (why the output occurs. The goal is understanding\227not memorising outputs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 662.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Topics covered:) Tj /F1 9.2 Tf ( Arithmetic, relational, logical, bitwise and shift, assignment, unary, ternary, instanceof, precedence) Tj T* (and associativity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 630.3008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (1. Arithmetic Operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 606.3008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q1. What are arithmetic operators in Java? Explain with examples.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 573.9008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Arithmetic operators perform mathematical calculations on numeric values. Java's five basic) Tj T* (arithmetic operators are addition \(+\), subtraction \(-\), multiplication \(*\), division \(/\), and modulus \(%\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 488.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 72 Tm /F3 8 Tf 10 TL (int a = 20;) Tj T* (int b = 6;) Tj T*  T* (System.out.println\(a + b\);) Tj T* (System.out.println\(a - b\);) Tj T* (System.out.println\(a * b\);) Tj T* (System.out.println\(a / b\);) Tj T* (System.out.println\(a % b\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 468.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 413.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 42 Tm /F3 8 Tf 10 TL (26) Tj T* (14) Tj T* (120) Tj T* (3) Tj T* (2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 380.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( 20 / 6 produces 3 because both operands are integers. The fractional portion is discarded, not rounded.) Tj T* (20 % 6 produces 2 because 2 is the remainder after 6 goes into 20 three times.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 350.3008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( The modulus operator is often used to test divisibility, check even or odd numbers, and extract the last) Tj T* (digit of an integer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 326.3008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q2. What is the difference between the division \(/\) and modulus \(%\) operators?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 293.9008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( The division operator returns the quotient, while the modulus operator returns the remainder) Tj T* (after division.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 238.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 42 Tm /F3 8 Tf 10 TL (int a = 17;) Tj T* (int b = 5;) Tj T*  T* (System.out.println\("Quotient: " + a / b\);) Tj T* (System.out.println\("Remainder: " + a % b\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 218.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 193.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (Quotient: 3) Tj T* (Remainder: 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 160.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( Five fits into seventeen three whole times \(5 \327 3 = 15\), leaving a remainder of 2. For integer operands,) Tj T* (division truncates toward zero. With negative operands, Java's remainder has the sign of the dividend \(left operand\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 142.8008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 24.5 re B*
+Q
+q
+BT 1 0 0 1 8 3.7 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( For example, number % 2 == 0 is a common way to check whether an integer is even.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 118.8008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q3. What is the difference between integer division and floating-point division?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 73.20079 cm
+q
+BT 1 0 0 1 0 30.4 Tm -0.125678 Tw 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( The result depends on the operand types. If both operands are integral types, Java performs) Tj T* 0 Tw (integer division and discards the fractional part. If either operand is float or double, Java performs floating-point) Tj T* (division.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/Contents 12 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 13 0 R
+/F2 8 0 R
+/F2-0 14 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 5131
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 677.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 102 Tm /F3 8 Tf 10 TL (int a = 10;) Tj T* (int b = 3;) Tj T*  T* (System.out.println\(a / b\);) Tj T* (System.out.println\(10.0 / 3\);) Tj T*  T* (double result = \(double\) a / b;) Tj T* (System.out.println\(result\);) Tj T*  T* (double assignedLater = 10 / 3;) Tj T* (System.out.println\(assignedLater\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 657.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 612.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 32 Tm /F3 8 Tf 10 TL (3) Tj T* (3.3333333333333335) Tj T* (3.3333333333333335) Tj T* (3.0) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 579.1008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( In the final example, 10 / 3 is evaluated as integer division first, producing 3. Only then is 3 converted to) Tj T* (3.0 for assignment to the double variable. Casting before division changes the operation itself.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 549.1008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( If you need a decimal result, make at least one operand floating-point before division, for example) Tj T* (\(double\) a / b.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 510.1008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 18.5 Tm /F2 11.5 Tf 15 TL (Q4. What happens when we divide an integer by zero? Does it behave the same for) Tj T* (double values?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 464.5008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Integer division or remainder by zero throws ArithmeticException at runtime. Floating-point) Tj T* (division follows IEEE 754 rules: a non-zero finite value divided by positive or negative zero produces positive or) Tj T* (negative infinity, while zero divided by zero produces NaN.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 399.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 52 Tm /F3 8 Tf 10 TL (System.out.println\(10.0 / 0.0\);) Tj T* (System.out.println\(-10.0 / 0.0\);) Tj T* (System.out.println\(0.0 / 0.0\);) Tj T*  T* (// This would throw ArithmeticException:) Tj T* (// System.out.println\(10 / 0\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 379.3008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 344.3008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 22 Tm /F3 8 Tf 10 TL (Infinity) Tj T* (-Infinity) Tj T* (NaN) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 310.9008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( NaN means 'Not a Number'. Note that floating-point remainder by zero also produces NaN, whereas) Tj T* (integer remainder by zero throws ArithmeticException.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 293.4008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 24.5 re B*
+Q
+q
+BT 1 0 0 1 8 3.7 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Be precise: the integer expression 10 / 0 is not the same as the floating-point expression 10.0 / 0.0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 269.4008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q5. What is operator precedence in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 223.8008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Operator precedence determines which operators are grouped or evaluated first in an) Tj T* (expression. Multiplication, division and modulus have higher precedence than addition and subtraction. Parentheses) Tj T* (can be used to make the intended order explicit.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 168.8008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 42 Tm /F3 8 Tf 10 TL (int result = 10 + 5 * 2 - 4;) Tj T* (System.out.println\(result\);) Tj T*  T* (int changed = \(10 + 5\) * 2 - 4;) Tj T* (System.out.println\(changed\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 148.6008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 123.6008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (16) Tj T* (26) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 90.20079 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( In the first expression, multiplication happens first: 5 * 2 = 10. Then addition and subtraction are) Tj T* (evaluated left to right: 10 + 10 - 4 = 16. In the second expression, parentheses force 10 + 5 to happen first.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 17 0 R
+/F2 8 0 R
+/F2-0 18 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 5441
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 762.7008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Do not confuse precedence with associativity. Precedence chooses the operator group; associativity) Tj T* (determines grouping when operators have equal precedence.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 730.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (2. Relational Operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 706.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q6. What are relational operators in Java? Explain all relational operators.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 674.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Relational operators compare two compatible values and produce a boolean result: true or) Tj T* (false. The six common comparison operators are ==, !=, >, <) Tj (, >= and <) Tj (=.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 579.3008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 82 Tm /F3 8 Tf 10 TL (int a = 10;) Tj T* (int b = 20;) Tj T*  T* (System.out.println\(a == b\);) Tj T* (System.out.println\(a != b\);) Tj T* (System.out.println\(a > b\);) Tj T* (System.out.println\(a < b\);) Tj T* (System.out.println\(a >= b\);) Tj T* (System.out.println\(a <= b\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 559.1008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 494.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 52 Tm /F3 8 Tf 10 TL (false) Tj T* (true) Tj T* (false) Tj T* (true) Tj T* (false) Tj T* (true) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 460.7008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( 10 is not equal to 20, is less than 20, and is not greater than or equal to 20. These operators are) Tj T* (commonly used in if statements, loops and validation conditions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 443.2008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 24.5 re B*
+Q
+q
+BT 1 0 0 1 8 3.7 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Relational expressions return boolean values; they do not return the difference between the numbers.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 419.2008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q7. What is the difference between == and equals\(\) in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 373.6008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( For primitive values, == compares the actual values. For object references, == checks) Tj T* (whether both references identify the same object. equals\(\) is a method whose implementation defines logical equality;) Tj T* (String overrides it to compare character content.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 278.6008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 82 Tm /F3 8 Tf 10 TL (String s1 = new String\("Java"\);) Tj T* (String s2 = new String\("Java"\);) Tj T*  T* (System.out.println\(s1 == s2\);) Tj T* (System.out.println\(s1.equals\(s2\)\);) Tj T*  T* (int x = 10;) Tj T* (int y = 10;) Tj T* (System.out.println\(x == y\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 258.4008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 223.4008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 22 Tm /F3 8 Tf 10 TL (false) Tj T* (true) Tj T* (true) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 190.0008 cm
+q
+BT 1 0 0 1 0 17.2 Tm -0.023519 Tw 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( The two String objects contain the same text but are distinct objects, so s1 == s2 is false. String.equals\(\)) Tj T* 0 Tw (compares their contents, so it returns true. For the primitive integers, == compares their numeric values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 160.0008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( For your own classes, override equals\(\) \(and normally hashCode\(\)\) if you need logical equality rather) Tj T* (than reference identity.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 136.0008 cm
+q
+BT 1 0 0 1 0 3.5 Tm 15 TL /F2 11.5 Tf .121569 .305882 .47451 rg (Q8. Can we use >, <) Tj (, >= and <) Tj (= with String objects?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 103.6008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( No. Java does not define those relational operators for String objects. Use equals\(\) to test) Tj T* (content equality and compareTo\(\) to compare strings lexicographically.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 78.60079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (String first = "Java";) Tj T* (String second = "Python";) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+19 0 obj
+<<
+/Contents 20 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 21 0 R
+/F2 8 0 R
+/F2-0 22 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 5250
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 767.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (System.out.println\(first.equals\(second\)\);) Tj T* (System.out.println\(first.compareTo\(second\)\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 747.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 722.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (false) Tj T* (-6) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 675.9008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( compareTo\(\) returns zero when the strings are equal, a negative value when the first string comes) Tj T* (before the second, and a positive value when it comes after the second. The exact non-zero number is based on the) Tj T* (first differing characters \(or string length if one is a prefix\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 643.9008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (3. Logical Operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 619.9008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q9. What are logical operators in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 574.3008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Logical operators combine or reverse boolean expressions. The main conditional operators) Tj T* (are &) Tj (& \(AND\), || \(OR\), and ! \(NOT\). AND is true only when both conditions are true; OR is true when at least one is) Tj T* (true; NOT reverses a boolean value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 519.3008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 42 Tm /F3 8 Tf 10 TL (int age = 25;) Tj T*  T* (System.out.println\(age >= 18 && age <= 60\);) Tj T* (System.out.println\(age < 18 || age > 60\);) Tj T* (System.out.println\(!\(age >= 18\)\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 499.1008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 464.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 22 Tm /F3 8 Tf 10 TL (true) Tj T* (false) Tj T* (false) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 430.7008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( The first expression checks that age is within the inclusive range 18 to 60. The second checks whether) Tj T* (age is outside that range. The third reverses the result of age >= 18.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 400.7008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Logical operators are used in decision-making and validation, for example checking that a user meets an) Tj T* (age requirement and has a valid ID.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 376.7008 cm
+q
+BT 1 0 0 1 0 3.5 Tm 15 TL /F2 11.5 Tf .121569 .305882 .47451 rg (Q10. What is the difference between &) Tj (& and &) Tj (?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 331.1008 cm
+q
+BT 1 0 0 1 0 30.4 Tm -0.097257 Tw 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( When used with boolean operands, both can perform AND. The &) Tj (& operator short-circuits: if) Tj T* 0 Tw (the left operand is false, the right operand is not evaluated. The boolean & operator always evaluates both operands.) Tj T* (The & operator also performs bitwise AND on integral operands.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 236.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 82 Tm /F3 8 Tf 10 TL (int a = 10;) Tj T* (boolean result1 = \(a < 5 && ++a > 10\);) Tj T* (System.out.println\(result1\);) Tj T* (System.out.println\(a\);) Tj T*  T* (int b = 10;) Tj T* (boolean result2 = \(b < 5 & ++b > 10\);) Tj T* (System.out.println\(result2\);) Tj T* (System.out.println\(b\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 215.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 170.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 32 Tm /F3 8 Tf 10 TL (false) Tj T* (10) Tj T* (false) Tj T* (11) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 137.5008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( For &) Tj (&) Tj (, a < 5 is false, so ++a is skipped and a remains 10. For &) Tj (, both operands are evaluated, so ++b) Tj T* (runs and b becomes 11. The overall result is still false because the left condition is false.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 120.0008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 24.5 re B*
+Q
+q
+BT 1 0 0 1 8 3.7 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Do not say & is only a bitwise operator: with boolean operands it is a non-short-circuit logical AND.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+21 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+22 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+23 0 obj
+<<
+/Contents 24 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 25 0 R
+/F2 8 0 R
+/F2-0 26 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+24 0 obj
+<<
+/Length 4999
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 5) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 772.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q11. What is short-circuit evaluation in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 727.1008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Short-circuit evaluation means Java evaluates the right-hand side of a conditional) Tj T* -0.080269 Tw (expression only when it is needed to determine the result. For A &) Tj (& B, B is skipped if A is false. For A || B, B is skipped) Tj T* 0 Tw (if A is true.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 62 Tm /F3 8 Tf 10 TL (String name = null;) Tj T*  T* (if \(name != null && name.length\(\) > 0\) {) Tj T* (    System.out.println\("Valid name"\);) Tj T* (} else {) Tj T* (    System.out.println\("Name is missing or empty"\);) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 631.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 616.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 8 Tf 10 TL (Name is missing or empty) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 583.5008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( Because name != null is false, Java does not evaluate name.length\(\). This prevents a) Tj T* (NullPointerException. Short-circuiting can also avoid unnecessary work and side effects.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 553.5008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( This is a common safe pattern: check that a reference is not null before calling a method on it in the) Tj T* (right-hand condition.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 529.5008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q12. What is the difference between || and |?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 483.9008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( With boolean operands, both perform OR. The || operator short-circuits and skips the right) Tj T* (operand if the left operand is true. The boolean | operator always evaluates both operands. The | operator also) Tj T* (performs bitwise OR on integral values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 388.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 82 Tm /F3 8 Tf 10 TL (int a = 10;) Tj T* (boolean result1 = \(a > 5 || ++a > 10\);) Tj T* (System.out.println\(result1\);) Tj T* (System.out.println\(a\);) Tj T*  T* (int b = 10;) Tj T* (boolean result2 = \(b > 5 | ++b > 10\);) Tj T* (System.out.println\(result2\);) Tj T* (System.out.println\(b\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 368.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 323.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 32 Tm /F3 8 Tf 10 TL (true) Tj T* (10) Tj T* (true) Tj T* (11) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 290.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( For ||, the first condition is already true, so ++a is skipped. For |, both sides are evaluated, so ++b runs.) Tj T* (Both boolean expressions return true.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 258.3008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (4. Bitwise and Shift Operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 234.3008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q13. What are bitwise operators in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 188.7008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Bitwise operators work on individual bits of integral values. The commonly used operators) Tj T* (are & \(AND\), | \(OR\), ^ \(XOR\) and ~ \(complement\). They are useful for bit flags, masks and low-level data) Tj T* (manipulation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 113.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 62 Tm /F3 8 Tf 10 TL (int a = 5;) Tj T* (int b = 3;) Tj T*  T* (System.out.println\(a & b\);) Tj T* (System.out.println\(a | b\);) Tj T* (System.out.println\(a ^ b\);) Tj T* (System.out.println\(~a\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 93.50079 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 68.50079 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (1) Tj T* (7) Tj T* ET
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+25 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+27 0 obj
+<<
+/Contents 28 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 29 0 R
+/F2 8 0 R
+/F2-0 30 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+28 0 obj
+<<
+/Length 5438
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 6) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 767.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (6) Tj T* (-6) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 734.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( In binary, 5 is 0101 and 3 is 0011 \(shown using four bits for illustration\). AND gives 0001 \(1\), OR gives) Tj T* -0.051428 Tw (0111 \(7\), and XOR gives 0110 \(6\). Java int is 32 bits; ~ flips all 32 bits, so ~5 is -6 in two's-complement representation.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 57.02362 716.8008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 24.5 re B*
+Q
+q
+BT 1 0 0 1 8 3.7 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Remember the XOR identities: x ^ x is 0, and x ^ 0 is x.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 692.8008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q14. What is the difference between bitwise AND, OR and XOR?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 660.4008 cm
+q
+BT 1 0 0 1 0 17.2 Tm -0.053959 Tw 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( AND produces 1 only when both corresponding bits are 1. OR produces 1 when at least one) Tj T* 0 Tw (corresponding bit is 1. XOR produces 1 when the corresponding bits are different.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 595.4008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 52 Tm /F3 8 Tf 10 TL (int a = 6;) Tj T* (int b = 4;) Tj T*  T* (System.out.println\(a & b\);) Tj T* (System.out.println\(a | b\);) Tj T* (System.out.println\(a ^ b\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 575.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 540.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 22 Tm /F3 8 Tf 10 TL (4) Tj T* (6) Tj T* (2) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 520.0008 cm
+q
+BT 1 0 0 1 0 4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( 6 is 0110 and 4 is 0100. AND gives 0100 \(4\); OR gives 0110 \(6\); XOR gives 0010 \(2\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 496.0008 cm
+q
+BT 1 0 0 1 0 3.5 Tm 15 TL /F2 11.5 Tf .121569 .305882 .47451 rg (Q15. What are left shift \() Tj (<) Tj (<) Tj (\) and right shift \(>>\) operators?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 450.4008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Shift operators move the bits of an integer left or right. A left shift \() Tj (<) Tj (<) Tj (\) moves bits left and) Tj T* (fills the right-hand positions with zeros. A signed right shift \(>>\) moves bits right and copies the sign bit into the) Tj T* (left-hand positions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 375.4008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 62 Tm /F3 8 Tf 10 TL (int a = 8;) Tj T* (System.out.println\(a << 1\);) Tj T* (System.out.println\(a << 2\);) Tj T*  T* (int b = 16;) Tj T* (System.out.println\(b >> 1\);) Tj T* (System.out.println\(b >> 2\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 355.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 310.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 32 Tm /F3 8 Tf 10 TL (16) Tj T* (32) Tj T* (8) Tj T* (4) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 263.6008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( For positive values without overflow, shifting left by one position is equivalent to multiplying by 2; shifting) Tj T* (right by one is similar to integer division by 2. Be careful with negative numbers and overflow: shifts are bit operations,) Tj T* (not a general replacement for multiplication or division.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 239.6008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q16. What is the difference between >> and >>>?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 207.2008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Both shift bits right. The >> signed right shift preserves the sign by copying the leftmost sign) Tj T* (bit. The >>> unsigned right shift fills the newly opened leftmost positions with zeros.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 162.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 32 Tm /F3 8 Tf 10 TL (int a = -8;) Tj T*  T* (System.out.println\(a >> 1\);) Tj T* (System.out.println\(a >>> 1\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 142.0008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 117.0008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (-4) Tj T* (2147483644) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 83.60079 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( An int has 32 bits. Since -8 has a leading sign bit of 1, >> keeps filling from the left with 1 and the result) Tj T* (remains negative. >>> fills with 0, producing a large positive int. Both operators are available for int and long.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+29 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+30 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+31 0 obj
+<<
+/Contents 32 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 33 0 R
+/F2 8 0 R
+/F2-0 34 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+32 0 obj
+<<
+/Length 4098
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 7) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 767.7008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (5. Assignment Operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 743.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q17. What are assignment operators in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 711.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Assignment operators store a value in a variable. The basic operator is =. Compound) Tj T* (assignment operators combine an operation with assignment, such as +=, -=, *=, /= and %=.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 546.3008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 152 Tm /F3 8 Tf 10 TL (int a = 10;) Tj T*  T* (a += 5;) Tj T* (System.out.println\(a\);) Tj T*  T* (a -= 3;) Tj T* (System.out.println\(a\);) Tj T*  T* (a *= 2;) Tj T* (System.out.println\(a\);) Tj T*  T* (a /= 4;) Tj T* (System.out.println\(a\);) Tj T*  T* (a %= 3;) Tj T* (System.out.println\(a\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 526.1008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 471.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 42 Tm /F3 8 Tf 10 TL (15) Tj T* (12) Tj T* (24) Tj T* (6) Tj T* (0) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 437.7008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( The value changes step by step: 10 becomes 15, then 12, then 24, then 6, then 0. Compound) Tj T* (assignments are shorthand forms and are commonly used to update counters and totals.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 413.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q18. What is the difference between a = a + 5 and a += 5?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 368.1008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Both add 5 to a in ordinary cases. However, a compound assignment includes an implicit) Tj T* (conversion back to the left-hand variable's type. A normal assignment does not automatically narrow the result of a) Tj T* (numeric expression.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 243.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 112 Tm /F3 8 Tf 10 TL (byte a = 10;) Tj T* (a += 5;) Tj T* (System.out.println\(a\);) Tj T*  T* (// This does not compile:) Tj T* (// byte b = 10;) Tj T* (// b = b + 5;) Tj T*  T* (// This compiles with an explicit cast:) Tj T* (byte c = 10;) Tj T* (c = \(byte\) \(c + 5\);) Tj T* (System.out.println\(c\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 222.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 197.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (15) Tj T* (15) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 151.3008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( In b + 5, binary numeric promotion makes the arithmetic result an int, which cannot be assigned to byte) Tj T* (without a cast. The compound assignment a += 5 includes the narrowing conversion automatically. That conversion) Tj T* (can lose information if the result is outside the byte range.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 121.3008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( The language-level idea is that a += expression is similar to a = \(type of a\)\(a + expression\), with the) Tj T* (left-hand side evaluated only once.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+33 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+34 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+35 0 obj
+<<
+/Contents 36 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 37 0 R
+/F2 8 0 R
+/F2-0 38 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+36 0 obj
+<<
+/Length 5627
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 8) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 757.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 18.5 Tm /F2 11.5 Tf 15 TL (Q19. What happens when multiple compound assignment operators are used in one) Tj T* (expression?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 712.1008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Compound assignments have specific evaluation rules. The left-hand variable and its value) Tj T* -0.104866 Tw (are evaluated before the right-hand side is evaluated. This can produce results that may be surprising if you rewrite the) Tj T* 0 Tw (expression casually.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 677.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 22 Tm /F3 8 Tf 10 TL (int a = 5;) Tj T* (a += a *= 2;) Tj T* (System.out.println\(a\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 656.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 641.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 8 Tf 10 TL (15) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 595.3008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( The outer compound assignment first remembers the original left-hand value, 5. The right-hand) Tj T* (expression a *= 2 then changes a to 10 and produces 10. The outer operation adds the remembered 5 to that result) Tj T* (and stores 15. Avoid writing expressions like this in production code because they are difficult to read.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 565.3008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( When explaining this in an interview, mention left-hand evaluation and compound-assignment semantics) Tj T* (rather than relying only on a memorised output.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 533.3008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (6. Unary Operators) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 509.3008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q20. What is the difference between pre-increment and post-increment?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 463.7008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Both increment a numeric variable by one. Pre-increment \(++a\) increments first and) Tj T* (produces the updated value. Post-increment \(a++\) produces the current value for that expression and then increments) Tj T* (the variable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 398.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 52 Tm /F3 8 Tf 10 TL (int a = 5;) Tj T* (System.out.println\(++a\);) Tj T*  T* (int b = 5;) Tj T* (System.out.println\(b++\);) Tj T* (System.out.println\(b\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 378.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 343.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 22 Tm /F3 8 Tf 10 TL (6) Tj T* (5) Tj T* (6) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 310.1008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( With ++a, the value becomes 6 before it is used. With b++, the expression produces 5, then b becomes) Tj T* (6. If the increment is used as a standalone statement, both forms leave the variable increased by one.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 286.1008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q21. What is the output of int result = a++ + ++a?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 253.7008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Java evaluates the operands of this addition from left to right. The post-increment produces) Tj T* (the old value and then increments the variable; the pre-increment increments first and produces the new value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 198.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 42 Tm /F3 8 Tf 10 TL (int a = 5;) Tj T* (int result = a++ + ++a;) Tj T*  T* (System.out.println\(result\);) Tj T* (System.out.println\(a\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 178.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 153.5008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 12 Tm /F3 8 Tf 10 TL (12) Tj T* (7) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 120.1008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( Initially a is 5. First, a++ contributes 5 and then changes a to 6. Next, ++a changes a to 7 and) Tj T* (contributes 7. The sum is 5 + 7 = 12, and the final value of a is 7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 102.6008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 24.5 re B*
+Q
+q
+BT 1 0 0 1 8 3.7 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Trace each operand in order. Do not assume all occurrences of a in an expression use the same value.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 70.60079 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (7. Ternary and Other Operators) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+37 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+38 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+39 0 obj
+<<
+/Contents 40 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 41 0 R
+/F2 8 0 R
+/F2-0 42 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+40 0 obj
+<<
+/Length 5231
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 518.9 28.34646 Tm (Page 9) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 772.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q22. What is the ternary operator in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 727.1008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( The ternary operator \(?:\) is a conditional operator and a compact alternative to a simple) Tj T* (if-else expression. It has three parts: a boolean condition, the expression selected when true, and the expression) Tj T* (selected when false.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 652.1008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 62 Tm /F3 8 Tf 10 TL (int age = 20;) Tj T*  T* (String result = \(age >= 18\)) Tj T* (        ? "Eligible to Vote") Tj T* (        : "Not Eligible to Vote";) Tj T*  T* (System.out.println\(result\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 631.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 616.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 8 Tf 10 TL (Eligible to Vote) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 583.5008 cm
+q
+BT 1 0 0 1 0 17.2 Tm -0.024487 Tw 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( The condition age >= 18 is true, so Java selects the expression before the colon. The ternary operator is) Tj T* 0 Tw (an expression, so its selected value can be assigned, returned or passed to a method.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 566.0008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 24.5 re B*
+Q
+q
+BT 1 0 0 1 8 3.7 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Use it for simple choices. Prefer if-else when the logic is long or nested.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 542.0008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q23. Can we use nested ternary operators in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 509.6008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Yes. A ternary expression can contain another ternary expression. This allows multiple) Tj T* (conditions to be checked, but too much nesting can make code hard to read.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 444.6008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 52 Tm /F3 8 Tf 10 TL (int a = 10;) Tj T* (int b = 25;) Tj T* (int c = 15;) Tj T*  T* (int largest = \(a > b\) ? a : \(b > c ? b : c\);) Tj T* (System.out.println\(largest\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 424.4008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 409.4008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 2 Tm /F3 8 Tf 10 TL (25) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 376.0008 cm
+q
+BT 1 0 0 1 0 17.2 Tm -0.047971 Tw 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( The first condition, a > b, is false, so Java evaluates the nested expression b > c ? b : c. Since 25 > 15 is) Tj T* 0 Tw (true, b is selected. For complex decision-making, an if-else-if chain is usually clearer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 352.0008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q24. What is the instanceof operator in Java?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 306.4008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( instanceof checks whether an object reference refers to an object that is compatible with a) Tj T* (specified reference type, such as a class, subclass or interface. It returns a boolean. It is commonly used before) Tj T* (casting an object.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 161.4008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 132 Tm /F3 8 Tf 10 TL (class Animal { }) Tj T* (class Dog extends Animal { }) Tj T*  T* (public class Test {) Tj T* (    public static void main\(String[] args\) {) Tj T* (        Dog dog = new Dog\(\);) Tj T*  T* (        System.out.println\(dog instanceof Dog\);) Tj T* (        System.out.println\(dog instanceof Animal\);) Tj T*  T* (        String name = null;) Tj T* (        System.out.println\(name instanceof String\);) Tj T* (    }) Tj T* (}) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 141.2008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 106.2008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 22 Tm /F3 8 Tf 10 TL (true) Tj T* (true) Tj T* (false) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 72.80079 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( A Dog object is also an Animal because Dog extends Animal. A null reference is not an instance of any) Tj T* (type, so null instanceof String is false. instanceof is for reference types, not primitive values. Modern Java also) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+41 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+42 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+43 0 obj
+<<
+/Contents 44 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 45 0 R
+/F2 8 0 R
+/F2-0 46 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+44 0 obj
+<<
+/Length 5529
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 10) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 774.5008 cm
+q
+BT 1 0 0 1 0 4 Tm 13.2 TL /F1 9.2 Tf 0 0 0 rg (supports pattern matching with instanceof in suitable language versions.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 750.5008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Q25. Explain operator precedence and associativity in Java.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 704.9008 cm
+q
+BT 1 0 0 1 0 30.4 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Interview-ready answer:) Tj /F1 9.2 Tf ( Precedence determines which operators bind more tightly in an expression. Associativity) Tj T* (determines grouping when operators have the same precedence. Most arithmetic operators are left-associative;) Tj T* (assignment operators and the ternary operator are right-associative.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 609.9008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 82 Tm /F3 8 Tf 10 TL (int result = 20 / 5 * 2;) Tj T* (System.out.println\(result\);) Tj T*  T* (int a, b, c;) Tj T* (a = b = c = 10;) Tj T*  T* (System.out.println\(a\);) Tj T* (System.out.println\(b\);) Tj T* (System.out.println\(c\);) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 589.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 9.2 Tf 13.2 TL (Output:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 544.7008 cm
+%PreformattedPara
+0 0 0 rg
+BT 1 0 0 1 7 32 Tm /F3 8 Tf 10 TL (8) Tj T* (10) Tj T* (10) Tj T* (10) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 511.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Explanation:) Tj /F1 9.2 Tf ( Division and multiplication have equal precedence and are left-associative, so the first expression) Tj T* (groups as \(20 / 5\) * 2 = 8. Assignment is right-associative, so a = b = c = 10 groups as a = \(b = \(c = 10\)\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 481.3008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+BT 1 0 0 1 8 16.2 Tm 12.5 TL /F2 8.8 Tf 0 0 0 rg (Interview tip:) Tj /F1 8.8 Tf ( Use parentheses when an expression is difficult to read. A precedence table is a reference; you do not) Tj T* (need to memorise every level before understanding the common operators.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 449.3008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (8. Additional Tricky Concepts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 425.3008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (1. Can we use + with Strings?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 392.9008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (Yes. When one operand is a String, + performs string concatenation. For example, 10 + 20 + "Java" produces) Tj T* ("30Java", while "Java" + 10 + 20 produces "Java1020" because evaluation proceeds left to right.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 368.9008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (2. Can we increment a final variable?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 349.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (No. A final variable cannot be reassigned, so applying ++ or -- to it causes a compile-time error.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 325.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (3. Can we use == with objects?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 293.3008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (Yes. It checks whether two references identify the same object. Use equals\(\) when the class defines the logical) Tj T* (equality you need.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 269.3008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (4. Can ! be used with an integer?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 250.1008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (No. Logical NOT requires a boolean operand. Use bitwise complement ~ for integral values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 226.1008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (5. Does Java support operator overloading?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 193.7008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (Java does not allow programmers to define custom meanings for operators for their own classes. Some operators) Tj T* (have built-in behaviour for different types, such as + for numeric addition and String concatenation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 169.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (6. Can % be used with double values?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 137.3008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 17.2 Tm /F1 9.2 Tf 13.2 TL (Yes. Floating-point remainder is supported. It is not the same as a mathematical modulo operation in all cases,) Tj T* (especially with negative values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 113.3008 cm
+q
+BT 1 0 0 1 0 3.5 Tm 15 TL /F2 11.5 Tf .121569 .305882 .47451 rg (7. Can &) Tj (& be used with integers?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 94.10079 cm
+q
+BT 1 0 0 1 0 4 Tm 13.2 TL /F1 9.2 Tf 0 0 0 rg (No. The operands of &) Tj (& must be boolean expressions. Use & for bitwise AND on integral values.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+45 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+46 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+47 0 obj
+<<
+/Contents 48 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0.07
+>>
+>>
+/Font <<
+/F1 6 0 R
+/F1-0 49 0 R
+/F2 8 0 R
+/F2-0 50 0 R
+/F3 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+48 0 obj
+<<
+/Length 2560
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+.843137 .870588 .909804 RG
+.5 w
+n 51.02362 42.51969 m 544.252 42.51969 l S
+BT /F1 8 Tf 9.6 TL ET
+.392157 .454902 .545098 rg
+BT 1 0 0 1 51.02362 28.34646 Tm (Java Operators \226 Detailed Interview Q&A) Tj T* ET
+BT 1 0 0 1 514.452 28.34646 Tm (Page 11) Tj T* ET
+Q
+q
+1 0 0 1 57.02362 772.7008 cm
+q
+.121569 .305882 .47451 rg
+BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (8. Does ++ work on boolean?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 753.5008 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F1 9.2 Tf 13.2 TL (No. Increment and decrement operators require numeric operands; they cannot be applied to boolean variables.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 721.5008 cm
+q
+.090196 .211765 .364706 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL (9. Recommended Interview Preparation Strategy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 687.1008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Stage 1 \226 Fundamentals:) Tj /F1 9.2 Tf ( Understand arithmetic, relational and basic logical operators. Write small programs and) Tj T* (explain each result.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 654.7008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Stage 2 \226 Tricky expressions:) Tj /F1 9.2 Tf ( Practise short-circuit evaluation, pre/post increment, bitwise operations, type) Tj T* (promotion and compound assignment.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 622.3008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Stage 3 \226 Clear explanations:) Tj /F1 9.2 Tf ( Explain ternary expressions, instanceof, precedence and associativity. Show the) Tj T* (evaluation step by step.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 589.9008 cm
+q
+BT 1 0 0 1 0 17.2 Tm 13.2 TL /F2 9.2 Tf 0 0 0 rg (Suggested answer structure:) Tj /F1 9.2 Tf ( \(1\) Define the concept, \(2\) explain how it works, \(3\) give a short code example, \(4\)) Tj T* (state the output, and \(5\) explain why the output occurs.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 57.02362 559.9008 cm
+q
+.780392 .843137 .909804 RG
+.5 w
+.94902 .968627 .988235 rg
+n 2 -6 477.2283 37 re B*
+Q
+q
+0 0 0 rg
+BT 1 0 0 1 8 16.2 Tm /F1 8.8 Tf 12.5 TL (Final advice: Do not memorise outputs alone. Trace expressions one operation at a time and pay attention to operand) Tj T* (types, evaluation order and whether an operator short-circuits.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+q
+0.0 0.0 595.2756 841.8898 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+q
+0.743145 0.669131 -0.669131 0.743145 297.6378 420.9449 cm
+0.35 0.45 0.58 rg
+/gRLs0 gs
+BT
+/F2-0 46 Tf
+55.2 TL
+ET
+BT
+1 0 0 1 -326.347 0 Tm
+<53616e64656570422d3237313020207f20204a617661204e6f746573> Tj
+T*
+ET
+Q
+Q
+
+
+endstream
+endobj
+49 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+50 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+xref
+0 51
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000184 00000 n 
+0000000233 00000 n 
+0000000538 00000 n 
+0000006302 00000 n 
+0000006409 00000 n 
+0000006516 00000 n 
+0000006628 00000 n 
+0000006740 00000 n 
+0000006846 00000 n 
+0000007155 00000 n 
+0000012339 00000 n 
+0000012447 00000 n 
+0000012560 00000 n 
+0000012869 00000 n 
+0000018363 00000 n 
+0000018471 00000 n 
+0000018584 00000 n 
+0000018893 00000 n 
+0000024196 00000 n 
+0000024304 00000 n 
+0000024417 00000 n 
+0000024726 00000 n 
+0000029778 00000 n 
+0000029886 00000 n 
+0000029999 00000 n 
+0000030308 00000 n 
+0000035799 00000 n 
+0000035907 00000 n 
+0000036020 00000 n 
+0000036329 00000 n 
+0000040480 00000 n 
+0000040588 00000 n 
+0000040701 00000 n 
+0000041010 00000 n 
+0000046690 00000 n 
+0000046798 00000 n 
+0000046911 00000 n 
+0000047220 00000 n 
+0000052504 00000 n 
+0000052612 00000 n 
+0000052725 00000 n 
+0000053034 00000 n 
+0000058616 00000 n 
+0000058724 00000 n 
+0000058837 00000 n 
+0000059146 00000 n 
+0000061759 00000 n 
+0000061867 00000 n 
+trailer
+<<
+/Size 51
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+61980
+%%EOF
