@@ -1,6 +1,5 @@
 /*
 Interactive Coding Fun: Print 'Coding is Fun' N Times with User Input
-
 Write a Java program that takes an integer n as input from the user and prints the
 message "Coding is Fun" n times using a while loop.
  */
