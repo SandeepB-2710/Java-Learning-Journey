@@ -14,6 +14,7 @@ public class _06_UnderStanding_WhileLoop {
 		Scanner sc = new Scanner(System.in);
 		System.out.println("Enter the Number: ");
 		int n = sc.nextInt();
+		sc.close();
 		
 		int i = 2;
 		while (i <= n) {
