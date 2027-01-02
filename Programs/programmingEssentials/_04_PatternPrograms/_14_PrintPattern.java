@@ -8,7 +8,6 @@
  
  */
 
-
 package programmingEssentials._04_PatternPrograms;
 public class _14_PrintPattern {
 	public static void main(String[] args) {
