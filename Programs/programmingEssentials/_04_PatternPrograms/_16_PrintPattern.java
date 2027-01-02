@@ -10,8 +10,6 @@ A
 
  */
 
-
-
 package programmingEssentials._04_PatternPrograms;
 public class _16_PrintPattern {
 	public static void main(String[] args) {
